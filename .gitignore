@@ -1,0 +1,29 @@
+# Ignorer les dossiers de plateforme
+/android/
+/ios/
+/linux/
+/macos/
+/web/
+
+# Ignorer le dossier de build
+/build/
+
+# Ignorer les tests
+/test/
+
+# Ignorer les fichiers générés par Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/generated_plugin_registrant.dart
+
+# Garder seulement le dossier lib et assets
+!lib/
+!assets/
+
+# Garder pubspec.yaml et pubspec.lock
+!pubspec.yaml
+!pubspec.lock
