@@ -13,6 +13,7 @@
 
 # Ignorer les fichiers générés par Flutter / Dart
 .dart_tool/
+.idea/
 .packages
 .flutter-plugins
 .flutter-plugins-dependencies
